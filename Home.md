@@ -16,4 +16,5 @@ The application implements the following core features:
 - The current game state is displayed after each move
 - The game detects wins, losses, and draws
 - Players can start a new game after the current one ends
+
 All features are derived from defined User Stories and managed through a Kanban board.
