@@ -1,7 +1,18 @@
-TicTacToe Dokumentation
+# TicTacToe – Java Game Project
 
-Das Kanban-Board besteht aus den Spalten Backlog, Development, Testing, Code Review und Done.
-Jede User Story wird als eigene Karte mit eindeutiger ID angelegt.
-Beim Start der Bearbeitung wird die Karte auf „Development“ verschoben und ein Feature-Branch erstellt.
-Nach Abschluss der Implementierung wird ein Pull Request erstellt und die Karte auf „Code Review“ verschoben.
-Nach erfolgreichem Merge und CI/CD-Build wird die Karte auf „Done“ gesetzt.
+This project is a Java-based implementation of the classic Tic-Tac-Toe game.
+It was developed as part of a software engineering assignment with a strong focus on the entire software development lifecycle, including planning, implementation, testing, and DevOps practices.
+
+The goal of this project is not only to deliver a working game, but also to demonstrate professional development workflows using GitHub tools such as Kanban boards, feature branches, pull requests, and CI/CD pipelines.
+
+## Repository
+Link: https://github.com/cakmakkur/TicTacToe.git
+Note: The repository is public and includes the complete source code, CI/CD configuration, and build artifacts.
+
+## Project Scope
+The application implements the following core features:
+- Players can make valid moves on a 3x3 game board
+- The current game state is displayed after each move
+- The game detects wins, losses, and draws
+- Players can start a new game after the current one ends
+All features are derived from defined User Stories and managed through a Kanban board.
