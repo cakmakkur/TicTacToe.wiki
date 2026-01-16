@@ -7,6 +7,7 @@ The goal of this project is not only to deliver a working game, but also to demo
 
 ## Repository
 Link: https://github.com/cakmakkur/TicTacToe.git
+
 Note: The repository is public and includes the complete source code, CI/CD configuration, and build artifacts.
 
 ## Project Scope
