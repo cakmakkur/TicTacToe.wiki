@@ -29,7 +29,7 @@ To keep the repository structured and easy to understand, we follow a consistent
 Format:
 `feature/<id>-<short-description>`
 
-## Branch Types
+### Branch Types
 
 | Type | Purpose | Example |
 |------|---------|---------|
