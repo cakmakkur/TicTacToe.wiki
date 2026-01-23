@@ -14,28 +14,6 @@ Note: The repository is public and includes the complete source code, CI/CD conf
 
 ---
 
-## Project Scope
-The application implements the following core features:
-- Players can make valid moves on a 3x3 game board
-- The current game state is displayed after each move
-- The game detects wins, losses, and draws
-- Players can start a new game after the current one ends
-
-All features are derived from defined User Stories and managed through a Kanban board.
-
----
-
-## Tools & Technologies
-- Programming Language: Java
-- Build Tool: Maven
-- Version Control: Git & GitHub
-- Project Management: GitHub Projects (Kanban Board)
-- CI/CD: GitHub Actions
-- Testing: JUnit
-- Documentation: GitHub Wiki
-
----
-
 ## Documentation Structure
 This Wiki documents the entire workflow of the project:
 - **Project Setup** – Repository, Maven project, and branch protection
