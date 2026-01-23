@@ -11,3 +11,4 @@ Format:
 | `bugfix/`   | Bug fix | `bugfix/navbar-overflow` |
 | `hotfix/`   | Critical production fix | `hotfix/payment-crash` |
 | `refactor/` | Code improvement without new feature | `refactor/user-service` |
+| `test/` | Tests hinzufügen/ändern | `test/login-service` |
