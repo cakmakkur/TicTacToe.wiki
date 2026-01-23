@@ -21,13 +21,12 @@ The following configuration was used:
 - **Project type:** Maven Archetype
 - **Archetype:** `maven-archetype-quickstart`
 - **Project name:** TicTacToe
-- **JDK:** OpenJDK 20  **has to be adapted!!!!!!!!!!!!!!!!**
+- **JDK:** Temurin 21
 - **Project location:** Local IntelliJ project directory
 
 This setup generates a standardized Maven project structure and enables easy integration with testing and CI/CD pipelines.
 
-**Im bild stimmt der JDK nicht mit dem eigentlich verwendeten überein, Screenshot muss angepasst werden**
-<img width="804" height="731" alt="image" src="https://github.com/user-attachments/assets/d878fc53-948c-4230-a544-fb024fae7cda" />
+<img width="653" height="414" alt="image" src="https://github.com/user-attachments/assets/6647340f-9cb2-445a-b772-8dd2f7330a8d" />
 
 (Screenshot shows Maven Archetype selected, project name `TicTacToe`, selected JDK, and archetype `maven-archetype-quickstart`)
 
@@ -37,7 +36,8 @@ This setup generates a standardized Maven project structure and enables easy int
 
 After project creation, Maven generated the default directory structure:
 
-**Add project structure screenshot**
+<img width="287" height="302" alt="image" src="https://github.com/user-attachments/assets/154ada9b-1d1d-4537-bff0-118478497720" />
+
 (Screenshot shows `src/main/java`, `src/test/java`, and `pom.xml`)
 
 This structure separates production code from test code and follows Maven best practices.
