@@ -50,16 +50,11 @@ The Git repository was **initialized manually after the project was created**.
 
 Steps performed:
 1. Initialize a new Git repository (git init)
-
-**was mach gut init gemacht wurde**
 2. Add all project files 
 3. Create the initial commit
 
-This approach provides full control over version history from the beginning of the project.
+<img width="912" height="299" alt="Screenshot 2026-01-23 at 11 14 48" src="https://github.com/user-attachments/assets/d56f3b1c-8ec7-471e-af55-49ab23e09b08" />
 
-**Screenshot required:**
-- Terminal or IDE Git view showing the initial commit  
-(Screenshot displays the first commit on the `main` branch)
 
 ---
 
@@ -75,4 +70,3 @@ After completing the setup:
 - The Kanban board is ready to track user stories
 - The repository is prepared for CI/CD integration **is it? Haben wir dafür schon etwas einstellen müssen oder ist es einfach so?**
 
-This setup provides a clean and professional foundation for implementing the project requirements.
