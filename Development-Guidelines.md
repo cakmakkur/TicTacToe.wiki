@@ -14,3 +14,12 @@ Format:
 | `hotfix/`   | Critical production fix | `hotfix/payment-crash` |
 | `refactor/` | Code improvement without new feature | `refactor/user-service` |
 | `test/` | Tests hinzufügen/ändern | `test/login-service` |
+
+## Git Commit Naming Convention
+
+<type of the change>: <descrtiption of the change>
+
+Ex:
+* feat: new functionality implemented
+* fix: bug fixed
+* refactor: x class is refactored 
