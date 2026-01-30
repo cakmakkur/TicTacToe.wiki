@@ -17,7 +17,7 @@ Format:
 
 ## Git Commit Naming Convention
 
-<type of the change>: <descrtiption of the change>
+type of the change: descrtiption of the change
 
 Ex:
 * feat: new functionality implemented
