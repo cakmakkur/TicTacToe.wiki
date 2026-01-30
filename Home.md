@@ -16,7 +16,8 @@ Note: The repository is public and includes the complete source code, CI/CD conf
 
 ## Documentation Structure
 This Wiki documents the entire workflow of the project:
-- **Project Setup** – Repository, Maven project, and branch protection
+- [Project Setup](Project-Setup) – Repository, Maven project, and branch protection
+- [Development Guidlines](Development-Guidlines) - Git Naming Conventions
 - **Kanban Board & Workflow** – User stories and task management
 - **Development Workflow** – Exemplary implementation of one user story
 - **Testing** – Unit tests and CI execution
