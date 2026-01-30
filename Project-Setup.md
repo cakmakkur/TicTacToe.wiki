@@ -83,5 +83,5 @@ After completing the setup:
 - The Maven project builds successfully
 - The initial version is available on the `main` branch
 - The Kanban board is ready to track user stories
-- The repository is prepared for CI/CD integration **is it? Haben wir dafür schon etwas einstellen müssen oder ist es einfach so?**
+- The repository is prepared for CI/CD integration
 
