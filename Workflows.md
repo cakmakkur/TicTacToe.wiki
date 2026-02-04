@@ -20,7 +20,7 @@ Example workflow for a ticket "****#101 player makes a move****"
 * Acceptance criteria for this ticket defined
 * Ticket placed in backlog
 
-<img width="841" height="245" alt="Screenshot 2026-02-04 at 11 20 58" src="https://github.com/user-attachments/assets/be48efc1-7e01-4008-aa94-bcca3f8584a8" />
+<img width="1413" height="363" alt="1" src="https://github.com/user-attachments/assets/0f685246-dc34-42cd-afd7-e0f94bb5bb66" />
 
 * A new local branch created from the latest main branch and ticket placed under ****Doing****
 * Functionality implemented, ticket forwarded to ****Testing****
