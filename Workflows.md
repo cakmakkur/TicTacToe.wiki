@@ -39,4 +39,4 @@ Example workflow for a ticket "****#101 player makes a move****"
 
 <img width="1399" height="623" alt="3" src="https://github.com/user-attachments/assets/059adf5e-81d5-44ff-a78d-ab5fdd98cfb5" />
 
-* We pulled the new state of the main branch and merged it into our existing in-progress-branches
+* In the final step, we pulled the new state of the main branch and merged it into our existing in-progress-branches
