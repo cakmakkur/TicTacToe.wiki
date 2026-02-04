@@ -12,7 +12,7 @@ First a main.yml file is created in the project at .github/workflows . It ensure
 •⁠ Upload JAR artifact – save `target/*.jar` as `tictactoe-jar`
 
 
-## Ticket Workflow
+## Example Workflow of Processing a Ticket
 
 Example workflow for a ticket "****#101 player makes a move****"
 
