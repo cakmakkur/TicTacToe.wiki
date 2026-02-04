@@ -18,6 +18,10 @@ Example workflow for a ticket "****#101 player makes a move****"
 
 * Ticket created according to naming convention we defined (1xx for feature branches)
 * Acceptance criteria for this ticket defined
+
+<img width="841" height="245" alt="Screenshot 2026-02-04 at 11 20 58" src="https://github.com/user-attachments/assets/f31f9252-f205-4622-8268-06f9f165ce51" />
+
+
 * Ticket placed in * Backlog
 
 <img width="1413" height="363" alt="1" src="https://github.com/user-attachments/assets/0f685246-dc34-42cd-afd7-e0f94bb5bb66" />
