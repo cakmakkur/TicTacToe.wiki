@@ -19,7 +19,8 @@ Format:
 
 type of the change: descrtiption of the change
 
-Ex:
+Example:
 * feat: new functionality implemented
 * fix: bug fixed
 * refactor: x class is refactored 
+* added: test methods for class TicTacToe
